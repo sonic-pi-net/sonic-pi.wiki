@@ -2,7 +2,7 @@ The Sonic Pi GUI connects to the Ruby backend via OSC messages.  This is an info
 
 # From GUI to Server
 
-### /run-code `code`
+### /run-code `agent-name` `code`
 Runs the provided code in a new Sonic Pi thread via `__spider_eval_code`.  Not actually used by GUI at this time, more for interoperability with other front-ends.
 
 ### /save-and-run-buffer `filename` `code` `workspace`

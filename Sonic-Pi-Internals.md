@@ -17,3 +17,39 @@ Finally, the server is a sort of zookeeper for SuperCollider, which is up next.
 ## SuperCollider
 
 SuperCollider is the audio synthesis engine that makes Sonic Pi sound good.  The server keeps track of all the details of active notes, synthesizer parameters, FX, samples, and so on, and feeding all of that data to SuperCollider as it needs it via SC's documented OSC API (http://doc.sccode.org/Reference/Server-Command-Reference.html).  It runs in the background as `scsynth`.  SuperCollider is a third-party project with a life of its own, and is almost untouched by Sonic Pi developers.  The only exception so far is on the Windows platform, where one patch to the network code is applied to keep it from aggravating the Windows Firewall.
+
+# Folder Structure
+
+## Sonic Pi v3.1.0
+
+### app
+
+Contains the main program code for the server and GUI:
+
+* app/gui/qt - the main GUI code
+* app/gui/html - contains the code for the currently not maintained html interface, which also utilises some clojurescript
+
+* app/server/ruby/bin - contains the main ruby scripts that start the backend sonic pi server
+* app/server/ruby/vendor - contains ruby gems, some of which are needed for sonic pi to run, others may be there in preparation for future updates
+* app/server/ruby/lib/sonicpi - the backend server code, written in ruby
+* app/server/ruby/test - a set of test scripts to test the server code and ruby gems
+* app/server/erlang - erlang code for the server
+
+### bin
+
+bin contains the following files:
+* `sonic-pi` - a bash script which starts Sonic Pi when ran
+* `sonic-pi-graffiti` - a bash script that prints out the text art of the Sonic Pi logo
+
+### etc
+
+Most of the stuff in etc is used at runtime:
+
+* buffers - contains a wav file that drives the random system
+* doc - the source code for the documentation, only used at build time
+* examples - the source code for the examples, also only used at build time
+* samples - all the built-in audio samples
+* snippets - hidden feature, but planned to be used in the future
+* synthdefs - contains both compiled synths (required at runtime) and the designs to create them
+* wavetables - not yet used
+

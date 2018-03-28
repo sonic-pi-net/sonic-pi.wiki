@@ -26,8 +26,12 @@ SuperCollider is the audio synthesis engine that makes Sonic Pi sound good.  The
 
 Contains the main program code for the server and GUI:
 
-* app/gui/qt - the main GUI code
-* app/gui/html - contains the code for the currently not maintained html interface, which also utilises some clojurescript
+#### app/gui
+
+* app/gui/qt - the main GUI source code, and build scripts (some are outdated)
+* app/gui/html - contains the code for the currently not maintained html interface, which also utilises some clojurescript  
+
+#### app/server
 
 * app/server/ruby/bin - contains the main ruby scripts that start the backend sonic pi server
 * app/server/ruby/vendor - contains ruby gems, some of which are needed for sonic pi to run, others may be there in preparation for future updates

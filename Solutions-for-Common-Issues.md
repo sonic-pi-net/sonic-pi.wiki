@@ -34,7 +34,7 @@ and try closing the following processes:
 
 **Or you can see what processes are using the ports and close those processes:**
 
-***Note: be very careful what processes you close, make sure you don’t close any processes needed for your system to run***
+***Note: Be very careful what processes you close, make sure you don’t close any processes needed for your system to run***
 
 **On Raspbian, macOS or Linux:** To find the processes that are using the ports, open the Terminal and type `lsof -n -i:4556,4557,4558,4559,4560,4561,4562`. Check what those processes are (make sure that they aren’t critical to the system), then if it’s safe to do so, you can stop those processes by typing `kill [Process ID]`.
 

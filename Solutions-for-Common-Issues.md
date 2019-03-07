@@ -42,8 +42,8 @@ Suggestions to try to solve this:
 
    ***Note: Be very careful what processes you close, make sure you don’t close any processes that are critical to the system, or processes of another app you're doing some work on.***
 
-   **On Raspbian, macOS or Linux:** To find the processes that are using the ports, open the Terminal and type `lsof -n -i:4556,4557,4558,4559,4560,4561,4562`. Check what those processes are (make sure that they aren’t critical to the system), then if it’s safe to do so, you can stop those processes by typing `kill [Process ID]`.
+   **On Raspbian, macOS or Linux:** To find the processes that are using the ports, open the Terminal and type `lsof -n -i:4556,4557,4558,4559,4560,4561,4562`. Check what those processes are (_*make sure they aren’t important processes that are critical to the system, or processes of another app you're doing work on*_), then if it’s safe to do so, you can stop those processes by typing `kill [Process ID]`.
 
-   **On Windows:** Open the Command Prompt (press Win+r, type 'cmd' and press enter) and typing: `netstat -a -b -n -o`. This will display a list of some processes with the ports they're using. Look through the list to find any processes that are using the ports that Sonic Pi needs. Check what those processes are (make sure they aren’t important processes that are critical to the system, or processes of another app you're doing work on), then if it’s safe to do so, you can stop those processes from the Task Manager, or via. the Command Prompt by typing `taskkill /PID [Process ID]`.
+   **On Windows:** Open the Command Prompt (press Win+r, type 'cmd' and press enter) and typing: `netstat -a -b -n -o`. This will display a list of some processes with the ports they're using. Look through the list to find any processes that are using the ports that Sonic Pi needs. Check what those processes are (_*make sure they aren’t important processes that are critical to the system, or processes of another app you're doing work on*_), then if it’s safe to do so, you can stop those processes from the Task Manager, or via. the Command Prompt by typing `taskkill /PID [Process ID]`.
 
 We hope this helps. 🙂

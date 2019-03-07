@@ -1,4 +1,8 @@
-Here is a list of some solutions to a few common problems.
+Here is a list of some potential solutions to a few common problems. 
+
+**DISCLAMER: IN NO EVENT shall the authors of this wiki page or the core team be liable for any damages arising from following any suggestions or instructions on this wiki page.**
+
+**Also, while we hope this page is helpful, these are only suggestions and are not guaranteed to solve your issue.**
 
 ## Ports unavailable
 
@@ -16,30 +20,30 @@ The ports that Sonic Pi uses are ports 4556 to 4562:
 * 4561 - OSC MIDI out port
 * 4562 - OSC MIDI in port
 
-**Firstly, make sure Sonic Pi or Supercollider aren't already running!**
+Suggestions to try to solve this:
+1. **Firstly, make sure Sonic Pi or Supercollider aren't already running!**
 
-**Next, you can try to close other Sonic Pi related processes:**
+2. **Next, you can try to close other Sonic Pi related processes:**
+   
+   ***Note: Be very careful what processes you close, make sure you don’t close any processes that are critical to the system, or processes of another app you're doing some work on.***
 
-***Note: Be very careful what processes you close, make sure you don’t close any processes needed for your system to run, or of another app you're doing some work on.***
+   **If you're on Raspbian, macOS or Linux** open the System Monitor; or **if you're on Windows** open the Task Manager (press Win+r, type 'taskmgr', and press enter)...
 
-On Raspbian, macOS and Linux, try opening the System Monitor...
-On Windows, try opening the Task Manager (press Win+r, type 'taskmgr', and press enter)...
+   and try closing the following processes:
+   * beam.smp
+   * Erlang
+   * Ruby interpreter
+   * Sonic Pi
+   * Sonic Pi Portable Launcher
+   * Supercollider
+   * scsynth
 
-and try closing the following processes:
-* beam.smp
-* Erlang
-* Ruby interpreter
-* Sonic Pi
-* Sonic Pi Portable Launcher
-* Supercollider
-* scsynth
+3. **If that doesn't work, try to find out what processes are using the ports and close those processes (if it's safe to do so):**
 
-**Or you can see what processes are using the ports and close those processes:**
+   ***Note: Be very careful what processes you close, make sure you don’t close any processes that are critical to the system, or processes of another app you're doing some work on.***
 
-***Note: Be very careful what processes you close, make sure you don’t close any processes needed for your system to run, or of another app you're doing some work on.***
+   **On Raspbian, macOS or Linux:** To find the processes that are using the ports, open the Terminal and type `lsof -n -i:4556,4557,4558,4559,4560,4561,4562`. Check what those processes are (make sure that they aren’t critical to the system), then if it’s safe to do so, you can stop those processes by typing `kill [Process ID]`.
 
-**On Raspbian, macOS or Linux:** To find the processes that are using the ports, open the Terminal and type `lsof -n -i:4556,4557,4558,4559,4560,4561,4562`. Check what those processes are (make sure that they aren’t critical to the system), then if it’s safe to do so, you can stop those processes by typing `kill [Process ID]`.
-
-**On Windows:** Open the Command Prompt (press Win+r, type 'cmd' and press enter) and typing: `netstat -a -b -n -o`, then you can find the processes that are using the ports. Check what those processes are (make sure they aren’t critical to the system), then if it’s safe to do so, you can stop those processes from the Task Manager, or via. the Command Prompt by typing `taskkill /PID [Process ID]`.
+   **On Windows:** Open the Command Prompt (press Win+r, type 'cmd' and press enter) and typing: `netstat -a -b -n -o`. This will display a list of some processes with the ports they're using. Look through the list to find any processes that are using the ports that Sonic Pi needs. Check what those processes are (make sure they aren’t important processes that are critical to the system, or processes of another app you're doing work on), then if it’s safe to do so, you can stop those processes from the Task Manager, or via. the Command Prompt by typing `taskkill /PID [Process ID]`.
 
 We hope this helps. 🙂

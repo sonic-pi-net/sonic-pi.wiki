@@ -37,6 +37,8 @@ Suggestions to try to solve this:
    * Sonic Pi Portable Launcher
    * Supercollider
    * scsynth
+   * m2o
+   * o2m
 
 3. **If that doesn't work, try to find out what processes are using the ports and close those processes (if it's safe to do so):**
 

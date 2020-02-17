@@ -3,7 +3,7 @@
 **Main Pages**
 * [Home](https://github.com/samaaron/sonic-pi/wiki)
 * [Getting Started](https://github.com/samaaron/sonic-pi/wiki/Getting-Started)
-* [Solutions for Common Issues](https://github.com/samaaron/sonic-pi/wiki/Solutions-for-Common-Issues)
+* [Troubleshooting Issues](https://github.com/samaaron/sonic-pi/wiki/Troubleshooting-Issues)
 
 **Development**
 * [Dependencies](https://github.com/samaaron/sonic-pi/wiki/Dependencies)

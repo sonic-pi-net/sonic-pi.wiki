@@ -1,0 +1,1 @@
+This page has moved to [Troubleshooting Issues](https://github.com/samaaron/sonic-pi/wiki/Troubleshooting-Issues).

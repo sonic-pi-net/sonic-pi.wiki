@@ -60,6 +60,22 @@ Suggestions to try to solve this:
      * Open the Command Prompt (press Win+r, type 'cmd' and press enter) and typing: `netstat -a -b -n -o`. This will display a list of some processes with the ports they're using. Look through the list to find any processes that are using the ports that Sonic Pi needs.
      * Check what those processes are (***make sure they aren’t important processes that are critical to the system, or processes of another app you're doing work on***), then if it’s safe to do so, you can stop those processes from the Task Manager, or via. the Command Prompt by typing `taskkill /PID [Process ID]`.
 
+## Unable to create [path]/.sonic-pi due to permissions errors
+
+To fix this you can set the `SONIC_PI_HOME` environment variable to a folder that your user can create files in. Then Sonic Pi will create a .sonic-pi folder in that location.
+
+To set it permanently for the current user:
+
+**On Windows:**
+
+  * Open the Command Prompt (press Win+r, type 'cmd' and press enter)
+  * Enter the command `setx SONIC_PI_HOME "path/to/folder"` (Replace `path/to/folder` with a folder that your user can make files & folders in)
+
+**On macOS, Linux or Raspbian:**
+
+  * Open the terminal
+  * Enter the command `printf "\nSONIC_PI_HOME=\"path/to/folder\"" >> ~/.bashrc`. (Replace `path/to/folder` with a folder that your user can make files & folders in) (The double `>`'s, and the `\`'s are important!!)
+
 ## Linux: There is no sound with use_synth :piano
 
 You probably didn't install the SC3 plugins
@@ -69,7 +85,7 @@ is no binary package provided by your distribution, you can
 
 ## Linux: Trouble with JACK
 
-If the GUI complains that _"The Sonic Pi server could not be started!"_
+If the GUI complains that _"The Sonic Pi server could not be started!"_,
 or the message _"Loading previous buffer contents. Please wait..."_
 does not disappear from your buffers after startup, the most likely
 reason is a problem with JACK.
@@ -95,4 +111,5 @@ with the applications using sound that were running already, e.g.
 Firefox will stop playing audio once JACK starts. There is a guide on
 [how to configure JACK with PulseAudio](https://github.com/jackaudio/jackaudio.github.com/wiki/WalkThrough_User_PulseOnJack)
 to avoid this.
+
 ----

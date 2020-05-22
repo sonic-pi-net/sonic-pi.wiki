@@ -27,4 +27,4 @@ Welcome to the Sonic Pi wiki!
 
 * Sonic Pi Tutorial: https://sonic-pi.net/tutorial.html
 * Computing Education Resources for Schools: http://www.raspberrypi.org/learning/sonic-pi-lessons/
-* Music Education Toolkit for Schools: http://sonicpiliveandcoding.com
+* Music Education Toolkit for Schools: https://sonic-pi.mehackit.org/

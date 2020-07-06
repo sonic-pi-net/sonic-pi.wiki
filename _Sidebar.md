@@ -1,7 +1,7 @@
 ![Sonic Pi Logo](https://raw.githubusercontent.com/sonic-pi-net/sonic-pi/main/app/gui/qt/images/logo-smaller.png)
 
 **Main Pages**
-* [Home](https://github.com/samaaron/sonic-pi-net/wiki)
+* [Home](https://github.com/sonic-pi-net/sonic-pi-net/wiki)
 * [[Getting Started|Getting Started]]
 * [[Troubleshooting Issues|Troubleshooting Issues]]
 

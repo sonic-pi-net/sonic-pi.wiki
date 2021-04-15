@@ -19,10 +19,8 @@ It seems like some of the ports that Sonic Pi needs are being used by other proc
 The ports that Sonic Pi uses are ports 4556 to 4562:
 * 4556 - Scsynth port
 * 4556 - Scsynth send port
-* 4557 - Server OSC listen port
-* 4557 - GUI OSC out port
-* 4558 - Server OSC out port
-* 4558 - GUI OSC listen port
+* 4557 - GUI -> Server OSC port
+* 4558 - Server -> GUI OSC port
 * 4559 - Server incoming OSC cues port
 * 4560 - Erlang router port
 * 4561 - OSC MIDI out port
@@ -75,6 +73,15 @@ To set it permanently for the current user:
 
   * Open the terminal
   * Enter the command `printf "\nSONIC_PI_HOME=\"path/to/folder\"" >> ~/.bashrc`. (Replace `path/to/folder` with a folder that your user can make files & folders in) (The double `>`'s, and the `\`'s are important!!)
+
+## Raspberry Pi OS/Raspbian: Critical boot errors
+The version of Sonic Pi that is distributed with Raspberry Pi OS/Raspbian is outdated and has some issues.
+
+The best way to get Sonic Pi working on your system is:
+1) to make sure that you have the most recent version of Raspberry Pi OS loaded on your Pi
+2) to download Sonic Pi directly from our website: (https://sonic-pi.net)
+
+If your issue still isn't resolved, please create a bug report issue on GitHub.
 
 ## Linux: There is no sound with use_synth :piano
 

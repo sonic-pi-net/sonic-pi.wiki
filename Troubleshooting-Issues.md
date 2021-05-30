@@ -1,15 +1,53 @@
-**DISCLAMER: IN NO EVENT shall the authors of this wiki page or the core team be liable for any damages arising from following any suggestions or instructions on this wiki page.**
+<table>
+  <tr>
+    <th>Contents</th>
+  </tr>
+  <tr><td>
 
-**Also, while we hope this page is helpful, these are only suggestions and are not guaranteed to solve your issue.**
-***
+* [Doesn't work? First things to try](#doesnt-work-first-things-to-try)
+* [Where to look for clues](#where-to-look-for-clues)
+ 
+---
 
-## Doesn't work? Where to look for clues:
+**Common Issues**
 
+**All Platforms**
+* [Ports unavailable](#ports-unavailable)
+* [Unable to create [path]/.sonic-pi due to permissions errors](#unable-to-create-pathsonic-pi-due-to-permissions-errors)
+
+**Raspberry Pi OS/Raspbian/Linux**
+* [Raspberry Pi OS/Raspbian: Critical boot errors](#raspberry-pi-osraspbian-critical-boot-errors)
+* [Linux: There is no sound with use_synth :piano](#linux-there-is-no-sound-with-use_synth-piano)
+* [Linux: Trouble with JACK](#linux-trouble-with-jack)
+
+---
+* [Still not working? How to get support and report issues](#still-not-working)
+
+  </td></tr>
+</table>
+
+
+# Doesn't work? First things to try:
+
+If you encounter an issue with Sonic Pi, it's always a good idea to try these things first:
+1. Make sure you're using the latest version of Sonic Pi.
+
+   :information_source: You can find the current version in the bottom bar of the UI, or at the top of the GUI log file. See https://sonic-pi.net to find the latest version.
+
+2. Try restarting Sonic Pi and see if that resolves your issue.
+
+3. Try restarting your system and see if that resolves your issue.
+
+
+
+If those don't work, then see below for a list of suggestions to solve common issues. Hopefully they'll help you resolve your issue. :)
+
+## Where to look for clues:
 If you have trouble with Sonic Pi, have a look at the logs. You will
 find the log files in your user home directory in `~/.sonic-pi/log/`.
 Most likely, you will find a helpful error message there.
 
-
+# Common Issues
 Here is a list of some potential solutions to a few common problems. 
 
 ## Ports unavailable
@@ -120,3 +158,12 @@ Firefox will stop playing audio once JACK starts. There is a guide on
 to avoid this.
 
 ----
+
+# Still not working?
+Don't worry! Sonic Pi has a great community from which you can ask for help and get support. 
+* Feel free to create a post under the ["Support, Help & Resources" section of the in-thread forums.](https://in-thread.sonic-pi.net/c/support-help-resources/16)
+* If you think it's a bug, you can [open an issue on our GitHub repository](https://github.com/sonic-pi-net/sonic-pi/issues/) so it can be discussed and resolved and/or fixed. Reporting bugs helps improve Sonic Pi, making it better for everyone to use!
+
+----
+
+If you come across other common issues which you've come across, and want to help others going through them, then feel free to edit this page and add them. :)

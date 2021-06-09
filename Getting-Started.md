@@ -1,8 +1,10 @@
 # Getting Started with Sonic Pi
 
-This documentation will help you get started with the Sonic Pi app. We'll show you how to install it on your Raspberry Pi, to launch it and finally how to program your first musical composition.
+This documentation will help you get started with the Sonic Pi app. We'll show you how to install it on your system, to launch it and finally how to program your first musical composition.
 
 ## Installation
+
+Sonic Pi is currently available for: **Windows**, **macOS** and **Raspberry Pi OS**. (Note that other Linux distros are not officially supported!)
 
 Installing Sonic Pi is simple. Head over to https://sonic-pi.net/ and download the latest version for your platform. Then double click the downloaded installer and follow the instructions shown.
 

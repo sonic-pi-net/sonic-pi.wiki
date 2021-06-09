@@ -113,11 +113,18 @@ To set it permanently for the current user:
   * Enter the command `printf "\nSONIC_PI_HOME=\"path/to/folder\"" >> ~/.bashrc`. (Replace `path/to/folder` with a folder that your user can make files & folders in) (The double `>`'s, and the `\`'s are important!!)
 
 ## Raspberry Pi OS/Raspbian: Critical boot errors
-The version of Sonic Pi that is distributed with Raspberry Pi OS/Raspbian is outdated and has some issues.
+
+The version of Sonic Pi (v3.1) that is bundled with the Raspberry Pi (and provided in the Raspberry Pi software repository) is outdated, was built outside of the core team's control, and is partially broken.
 
 The best way to get Sonic Pi working on your system is:
-1) to make sure that you have the most recent version of Raspberry Pi OS loaded on your Pi
-2) to download Sonic Pi directly from our website: (https://sonic-pi.net)
+1) Make sure that you have the most recent version of Raspberry Pi OS loaded on your Pi. (See https://www.raspberrypi.org/documentation/raspbian/updating.md for info about updating)
+2) Uninstall the built-in Sonic Pi v3.1
+   ```bash
+   sudo apt-get remove sonic-pi
+   ```
+3) Download the latest version from our own website: https://sonic-pi.net
+4) Double click on the downloaded file to install it (and enter the Pi user's account password when prompted)
+5) Reboot your Raspberry Pi
 
 If your issue still isn't resolved, please create a bug report issue on GitHub.
 

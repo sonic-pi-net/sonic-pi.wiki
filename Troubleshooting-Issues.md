@@ -173,4 +173,4 @@ Don't worry! Sonic Pi has a great community from which you can ask for help and 
 
 ----
 
-If you come across other common issues which you've come across, and want to help others going through them, then feel free to edit this page and add them. :)
+If you come across any other issues, and want to help others going through them, then feel free to edit this page and add them. :)

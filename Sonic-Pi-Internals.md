@@ -4,6 +4,8 @@ So you want to peek under the hood?  Whether you're a seasoned hacker or a compl
 
 # Moving pieces
 
+![Sonic Pi Architecture](https://aws1.discourse-cdn.com/standard20/uploads/sonic_pi/original/1X/b84d5c496994c2c3c511cf5fa6c2e9003bbfc9d5.jpg)
+
 ## GUI
 You've interacted plenty with the user interface of Sonic Pi (the GUI).  The GUI is written in C++ and uses the Qt framework, since that's a nice way to build cross-platform graphical applications (RasPi, Mac, Windows, and Linux at last count).  However, the GUI doesn't do any of the heavy lifting of running code or making sound.  Instead, it communicates with...
 

@@ -8,6 +8,7 @@
 **Useful Resources**
 * [Tutorial](https://sonic-pi.net/tutorial.html)
 * [Sonic Pi in-thread Forums](https://in-thread.sonic-pi.net/)
+* [[External Tools|External Tools]]
 * [[More Resources|Useful Resources]]
 
 **Information**

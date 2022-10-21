@@ -24,7 +24,6 @@
 | Paste | Meta-v, Ctrl-y |
 | Set mark | Ctrl-Space |
 | Escape highlighting mode | Ctrl-g |
- 
 | **Link** | |
 | Toggle Link | |
 | Tap tempo | |

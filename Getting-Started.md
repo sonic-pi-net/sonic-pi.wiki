@@ -4,9 +4,9 @@ This documentation will help you get started with the Sonic Pi app. We'll show y
 
 ## Installation
 
-Sonic Pi is currently available for: [Windows](https://yip.su/2bCvk4), [macOS](https://sonic-pi.net/#mac) and [Raspberry Pi OS](https://sonic-pi.net/#rp). (Note that other Linux distros are not officially supported!)
+Sonic Pi is currently available for: [Windows](https://sonic-pi.net/#windows), [macOS](https://sonic-pi.net/#mac) and [Raspberry Pi OS](https://sonic-pi.net/#rp). (Note that other Linux distros are not officially supported!)
 
-Installing Sonic Pi is simple. Head over to [https://sonic-pi.net/](https://yip.su/2bCvk4) and download the latest version for your platform. Then double click the downloaded installer and follow the instructions shown.
+Installing Sonic Pi is simple. Head over to https://sonic-pi.net/ and download the latest version for your platform. Then double click the downloaded installer and follow the instructions shown.
 
 **Notes for Raspberry Pi OS:**
 * The version of Sonic Pi bundled with Raspberry Pi OS is outdated and partially broken, so it's recommended to download and install the latest version from the website. See https://github.com/sonic-pi-net/sonic-pi/issues/2783#issuecomment-857285479 for more info.
